@@ -1,0 +1,10 @@
+21. Write a Python program to find all Armstrong numbers within a given interval.
+22. Write a Python program to find the sum of natural numbers up to n.
+23. Write a Python program to find the LCM (Least Common Multiple) of two numbers.
+24. Write a Python program to find the HCF (Highest Common Factor) of two numbers.
+25. Write a Python program to convert a decimal number into binary.
+26. Write a Python program to convert a decimal number into octal.
+27. Write a Python program to convert a decimal number into hexadecimal.
+28. Write a Python program to find the ASCII value of a character.
+29. Write a Python program to create a simple calculator that performs addition, subtraction,multiplication, and division.
+30. Write a Python program to display the Fibonacci sequence using recursion.

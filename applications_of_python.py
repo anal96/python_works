@@ -1,0 +1,1 @@
+print("Django,data science,web development,automation,game development,artificial intelligence,python is a versatile programming language that can be used for a wide range of applications. Here are some of the key areas where Python is commonly used:")
